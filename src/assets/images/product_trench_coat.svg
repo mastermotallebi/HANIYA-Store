@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF4F6"/>
+  <ellipse cx="200" cy="348" rx="92" ry="12" fill="#E9D6DE"/>
+  <!-- Hanger -->
+  <path d="M200 46c0-10 14-14 14-4 0 8-14 10-14 18" stroke="#9D7B88" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 92l68-30 68 30" stroke="#9D7B88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Trench Coat Body -->
+  <path d="M148 86L108 122l-20 120 34 8 18-92-12 174h144l-12-174 18 92 34-8-20-120-40-36c-14 14-34 22-52 22s-38-8-52-22z" fill="#DFC7B4" stroke="#B6957E" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Lapels -->
+  <path d="M148 86l52 66-32 16-28-56z" fill="#EBD7C7" stroke="#B6957E" stroke-width="2.5"/>
+  <path d="M252 86l-52 66 32 16 28-56z" fill="#EBD7C7" stroke="#B6957E" stroke-width="2.5"/>
+  <!-- Center Placket & Buttons -->
+  <line x1="200" y1="152" x2="200" y2="332" stroke="#B6957E" stroke-width="2.5"/>
+  <circle cx="184" cy="182" r="5" fill="#7D5A47"/>
+  <circle cx="216" cy="182" r="5" fill="#7D5A47"/>
+  <circle cx="184" cy="242" r="5" fill="#7D5A47"/>
+  <circle cx="216" cy="242" r="5" fill="#7D5A47"/>
+  <!-- Waist Belt -->
+  <rect x="136" y="202" width="128" height="16" rx="4" fill="#C9AA92" stroke="#9C7A63" stroke-width="2.5"/>
+  <rect x="190" y="199" width="20" height="22" rx="4" fill="#FDF9FB" stroke="#8C6B57" stroke-width="2.5"/>
+  <path d="M180 218l-14 48 16 4 12-52" fill="#C9AA92" stroke="#9C7A63" stroke-width="2"/>
+</svg>

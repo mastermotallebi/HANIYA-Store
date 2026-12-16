@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF4F6"/>
+  <ellipse cx="200" cy="336" rx="88" ry="12" fill="#E9D6DE"/>
+  <!-- Hanger -->
+  <path d="M200 54c0-10 14-14 14-4 0 8-14 10-14 18" stroke="#9D7B88" stroke-width="4" stroke-linecap="round"/>
+  <path d="M134 98l66-28 66 28" stroke="#9D7B88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Cardigan Sleeves & Body -->
+  <path d="M144 92l-48 28-24 128 32 10 22-94 4 142h140l4-142 22 94 32-10-24-128-48-28c-12 24-30 56-56 56s-44-32-56-56z" fill="#DF9DB6" stroke="#BA6C8A" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Ribbed Knit Texture Lines -->
+  <path d="M132 288h136v18H132z" fill="#D084A1" stroke="#BA6C8A" stroke-width="2"/>
+  <path d="M74 234l30 8-4 16-30-8z" fill="#D084A1"/>
+  <path d="M326 234l-30 8 4 16 30-8z" fill="#D084A1"/>
+  <!-- V-Neck Placket & Pearl Buttons -->
+  <path d="M144 92l56 78 56-78" stroke="#BA6C8A" stroke-width="3" fill="none"/>
+  <line x1="200" y1="170" x2="200" y2="306" stroke="#BA6C8A" stroke-width="3"/>
+  <circle cx="200" cy="186" r="6" fill="#FFFDF9" stroke="#C9A2B1" stroke-width="2"/>
+  <circle cx="200" cy="218" r="6" fill="#FFFDF9" stroke="#C9A2B1" stroke-width="2"/>
+  <circle cx="200" cy="250" r="6" fill="#FFFDF9" stroke="#C9A2B1" stroke-width="2"/>
+  <circle cx="200" cy="282" r="6" fill="#FFFDF9" stroke="#C9A2B1" stroke-width="2"/>
+</svg>

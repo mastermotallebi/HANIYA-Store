@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF4F6"/>
+  <ellipse cx="200" cy="340" rx="86" ry="12" fill="#E9D6DE"/>
+  <!-- Hanger -->
+  <path d="M200 52c0-10 14-14 14-4 0 8-14 10-14 18" stroke="#9D7B88" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 96l70-30 70 30" stroke="#9D7B88" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Poplin Shirt -->
+  <path d="M152 86l-54 24-20 132 34 8 20-84-2 150h140l-2-150 20 84 34-8-20-132-54-24c-12 12-30 18-48 18s-36-6-48-18z" fill="#FFFFFF" stroke="#BFA5B0" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Collar -->
+  <path d="M156 84l44 36-32 16-20-40z" fill="#FAF2F5" stroke="#BFA5B0" stroke-width="2.5"/>
+  <path d="M244 84l-44 36 32 16 20-40z" fill="#FAF2F5" stroke="#BFA5B0" stroke-width="2.5"/>
+  <!-- Placket & Pocket -->
+  <line x1="200" y1="120" x2="200" y2="316" stroke="#D7C3CC" stroke-width="2.5"/>
+  <circle cx="200" cy="148" r="3.5" fill="#BA4778"/>
+  <circle cx="200" cy="184" r="3.5" fill="#BA4778"/>
+  <circle cx="200" cy="220" r="3.5" fill="#BA4778"/>
+  <circle cx="200" cy="256" r="3.5" fill="#BA4778"/>
+  <path d="M218 158h36v36c0 6-8 10-18 10s-18-4-18-10v-36z" fill="#FDF8FA" stroke="#D7C3CC" stroke-width="2"/>
+</svg>

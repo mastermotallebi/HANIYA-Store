@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF4F6"/>
+  <ellipse cx="200" cy="356" rx="95" ry="12" fill="#E9D6DE"/>
+  <!-- Trousers Silhouette -->
+  <path d="M138 66h124l18 272h-66l-14-168-14 168h-66L138 66z" fill="#4A3540" stroke="#2D1E26" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Waistband & Belt Loops -->
+  <rect x="136" y="62" width="128" height="24" rx="4" fill="#5D4351" stroke="#2D1E26" stroke-width="2.5"/>
+  <rect x="156" y="60" width="8" height="28" rx="2" fill="#3B2932"/>
+  <rect x="236" y="60" width="8" height="28" rx="2" fill="#3B2932"/>
+  <circle cx="200" cy="74" r="4.5" fill="#E8C5D4"/>
+  <!-- Pleat Lines -->
+  <line x1="164" y1="86" x2="152" y2="334" stroke="#6E5261" stroke-width="2" stroke-dasharray="4 4"/>
+  <line x1="236" y1="86" x2="248" y2="334" stroke="#6E5261" stroke-width="2" stroke-dasharray="4 4"/>
+  <!-- Pockets -->
+  <path d="M138 92c16 12 22 30 22 48" stroke="#6E5261" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M262 92c-16 12-22 30-22 48" stroke="#6E5261" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

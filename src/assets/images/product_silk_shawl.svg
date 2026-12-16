@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#FAF4F6"/>
+  <ellipse cx="200" cy="342" rx="90" ry="12" fill="#E9D6DE"/>
+  <!-- Draped Silk Shawl -->
+  <path d="M126 112c24-38 124-38 148 0 18 28 10 74-16 96l28 118-56-16-24 26-34-126c-46-18-68-62-46-98z" fill="#F2D7E2" stroke="#C77C9A" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M144 120c22-24 90-24 112 0 16 18 8 56-16 74l-56 118-32-120c-22-18-24-54-8-72z" fill="#FAEBF1" stroke="#C77C9A" stroke-width="2.5"/>
+  <!-- Subtle Floral / Bow Motifs -->
+  <circle cx="195" cy="144" r="10" fill="#D989A9" opacity="0.55"/>
+  <circle cx="222" cy="176" r="7" fill="#D989A9" opacity="0.45"/>
+  <circle cx="176" cy="212" r="9" fill="#D989A9" opacity="0.5"/>
+  <circle cx="242" cy="264" r="8" fill="#D989A9" opacity="0.5"/>
+  <path d="M150 186c28 10 66 8 92-10" stroke="#C77C9A" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
